@@ -1,0 +1,24 @@
+{
+  "groups": [
+    {
+      "name": "openapi.gateway",
+      "type": "com.hf.openapi.gateway.config.GatewayAccessProperties",
+      "sourceType": "com.hf.openapi.gateway.config.GatewayAccessProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "openapi.gateway.sensitive-fields",
+      "type": "java.util.List<java.lang.String>",
+      "description": "日志输出前需要脱敏的敏感字段名称。",
+      "sourceType": "com.hf.openapi.gateway.config.GatewayAccessProperties"
+    },
+    {
+      "name": "openapi.gateway.timestamp-allowed-skew-seconds",
+      "type": "java.lang.Long",
+      "description": "时间戳允许偏差，单位秒。",
+      "sourceType": "com.hf.openapi.gateway.config.GatewayAccessProperties"
+    }
+  ],
+  "hints": []
+}

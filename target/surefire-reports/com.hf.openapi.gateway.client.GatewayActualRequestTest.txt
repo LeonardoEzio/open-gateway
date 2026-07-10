@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.hf.openapi.gateway.client.GatewayActualRequestTest
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.215 s -- in com.hf.openapi.gateway.client.GatewayActualRequestTest

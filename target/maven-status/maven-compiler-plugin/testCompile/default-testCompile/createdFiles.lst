@@ -1,0 +1,8 @@
+com\hf\openapi\gateway\support\RequestParamExtractorTest.class
+com\hf\openapi\gateway\support\SensitiveDataMaskerTest.class
+com\hf\openapi\gateway\config\InMemoryGatewayConfigProviderTest.class
+com\hf\openapi\gateway\security\TimestampValidatorTest.class
+com\hf\openapi\gateway\security\SignatureServiceTest.class
+com\hf\openapi\gateway\config\RedisGatewayConfigProviderTest.class
+com\hf\openapi\gateway\client\GatewayActualRequestTest.class
+com\hf\openapi\gateway\support\RouteTargetUriBuilderTest.class
